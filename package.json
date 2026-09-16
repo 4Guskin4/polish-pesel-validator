@@ -1,0 +1,25 @@
+{
+  "name": "polish-pesel-validator",
+  "version": "0.1.0",
+  "description": "Validate a Polish PESEL number and decode the birth date and sex from it. No dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "pesel": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "pesel",
+    "poland",
+    "id-verification",
+    "kyc",
+    "validation",
+    "checksum"
+  ],
+  "license": "MIT"
+}
